@@ -116,7 +116,6 @@ function render(){
   cats.forEach(tagClass);
   if(cat!=='전체'&&!cats.includes(cat))cat='전체';
   $('#chips').innerHTML=['전체',...cats].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}${c==='전체'?'':' '+rows.filter(r=>r.cat===c).length}</button>`).join('');
-  $('#cats').innerHTML=cats.map(c=>`<option value="${esc(c)}">`).join('');
   $('#vTable').setAttribute('aria-pressed',view==='table');$('#vGrid').setAttribute('aria-pressed',view==='grid');
   const r=filtered(),L=$('#list');
   if(!rows.length){L.innerHTML='<p class="empty">아직 링크가 없어요.</p>'}
