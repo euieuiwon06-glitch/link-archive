@@ -23,6 +23,7 @@
 {"id":"waffle-city-film","name":"와플 도시 실사 영상","cat":"영상","date":"2026-11-17","desc":"와플 속 작은 도시 실사 영상 17초","url":"https://euieuiwon06-glitch.github.io/waffle-city-film"},
 {"id":"fashion-landing-film","name":"패션 랜딩 영상","cat":"영상","date":"2026-12-24","desc":"패션 웹사이트 첫 화면용 랜딩 영상 13초","url":"https://euieuiwon06-glitch.github.io/fashion-landing-film"},
 {"id":"afterlight-film","name":"AFTERLIGHT 패션 필름","cat":"영상","date":"2026-12-24","desc":"필름 카메라 질감으로 후보정한 15초 패션 필름","url":"https://euieuiwon06-glitch.github.io/afterlight-film"},
+{"id":"adaptive-controller-film","name":"Adaptive Controller 제품 영상","cat":"영상","date":"2027-01-01","desc":"보조 컨트롤러 3D 렌더링 제품 영상 15초","url":"https://euieuiwon06-glitch.github.io/adaptive-controller-film"},
 {"id":"gulture-web","name":"gulture 홈페이지","cat":"웹사이트","date":"2026-10-14","desc":"gulture 웹 시안 19화면 구현","url":"https://euieuiwon06-glitch.github.io/gulture-web"},
 {"id":"gulture-web-b","name":"gulture 시안B","cat":"웹사이트","date":"2026-10-14","desc":"gulture 시안B 3가지 해상도 21화면","url":"https://euieuiwon06-glitch.github.io/gulture-web-b"},
 {"id":"dock-style-landing","name":"Dock 스타일 랜딩","cat":"웹사이트","date":"2026-10-14","desc":"1440 랜딩 와이어프레임, 네이비 포인트","url":"https://euieuiwon06-glitch.github.io/dock-style-landing"},
