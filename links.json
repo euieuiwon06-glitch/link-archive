@@ -39,5 +39,6 @@
 {"id":"posture-coach-web","name":"자세코치","cat":"앱·도구","date":"2026-11-04","desc":"자세 교정 앱 프로토타입","url":"https://euieuiwon06-glitch.github.io/posture-coach-web"},
 {"id":"lumina-3d","name":"LUMINA 3D","cat":"게임","date":"2026-09-16","desc":"3D 게임 데모","url":"https://euieuiwon06-glitch.github.io/lumina-3d"},
 {"id":"kpr-miraen-research","name":"KPR 미래엔 리서치","cat":"리서치","date":"2026-12-03","desc":"KPR 공모전 미래엔 기업PR 리서치 정리","url":"https://euieuiwon06-glitch.github.io/kpr-miraen-research"},
-{"id":"question-relay","name":"질문 릴레이 홈페이지","cat":"웹사이트","date":"2026-12-27","desc":"KPR 공모전 미래엔 실험 키트 아카이브·판매 홈페이지 시안","url":"https://euieuiwon06-glitch.github.io/question-relay"}
+{"id":"question-relay","name":"질문 릴레이 홈페이지","cat":"웹사이트","date":"2026-12-27","desc":"KPR 공모전 미래엔 실험 키트 아카이브·판매 홈페이지 시안","url":"https://euieuiwon06-glitch.github.io/question-relay"},
+{"id":"cocodamdong-web","name":"코코담동 쇼핑몰","cat":"웹사이트","date":"2027-01-02","desc":"식품 쇼핑몰 시안, 모바일·PC 화면 연결","url":"https://euieuiwon06-glitch.github.io/cocodamdong-web"}
 ]
